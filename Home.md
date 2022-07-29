@@ -1,1 +1,1 @@
-Welcome to the png2dds wiki!
+[Performance](Performance)
