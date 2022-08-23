@@ -137,19 +137,12 @@ NVIDIA Texture Tools (GPU): 28.3701667 seconds
 ```
 
 ## Full results
+[00_5950X_crawl_tiles.csv](https://github.com/joseasoler/png2dds/files/9400542/00_5950X_crawl_tiles.csv)
+[00_i7-9750H_crawl_tiles.csv](https://github.com/joseasoler/png2dds/files/9400543/00_i7-9750H_crawl_tiles.csv)
+[01_5950X_AmbientCG_Bricks075A_4K.csv](https://github.com/joseasoler/png2dds/files/9400544/01_5950X_AmbientCG_Bricks075A_4K.csv)
+[01_i7-9750H_AmbientCG_Bricks075A_4K.csv](https://github.com/joseasoler/png2dds/files/9400545/01_i7-9750H_AmbientCG_Bricks075A_4K.csv)
+[02_5950X_AmbientCG_MetalPlates014_4K.csv](https://github.com/joseasoler/png2dds/files/9400546/02_5950X_AmbientCG_MetalPlates014_4K.csv)
+[02_5950X_i7-9750H_AmbientCG_MetalPlates014_4K.csv](https://github.com/joseasoler/png2dds/files/9400547/02_5950X_i7-9750H_AmbientCG_MetalPlates014_4K.csv)
+[03_5950X_Webb_Full_Res.csv](https://github.com/joseasoler/png2dds/files/9400548/03_5950X_Webb_Full_Res.csv)
+[03_i7-9750H_Webb_Full_Res.csv](https://github.com/joseasoler/png2dds/files/9400549/03_i7-9750H_Webb_Full_Res.csv)
 
-[00_5950X_crawl_tiles.csv](uploads/04406c9bee0a90669932338596f0904b/00_5950X_crawl_tiles.csv)
-
-[00_i7-9750H_crawl_tiles.csv](uploads/00d85edac4ea022ab22539aa9b8101fd/00_i7-9750H_crawl_tiles.csv)
-
-[01_5950X_AmbientCG_Bricks075A_4K.csv](uploads/e658204d4a318decc76701dd97128816/01_5950X_AmbientCG_Bricks075A_4K.csv)
-
-[01_i7-9750H_AmbientCG_Bricks075A_4K.csv](uploads/e3be9a645fd50a37e241ab6f111bdfed/01_i7-9750H_AmbientCG_Bricks075A_4K.csv)
-
-[02_5950X_AmbientCG_MetalPlates014_4K.csv](uploads/ea2e257de5d4c693b2fb6d6fa6710178/02_5950X_AmbientCG_MetalPlates014_4K.csv)
-
-[02_i7-9750H_AmbientCG_MetalPlates014_4K.csv](uploads/473d3bcb682244dfec0f249c8eca00ab/02_i7-9750H_AmbientCG_MetalPlates014_4K.csv)
-
-[03_5950X_Webb_Full_Res.csv](uploads/e3d20431bb7cbec4c120ab62cbad8222/03_5950X_Webb_Full_Res.csv)
-
-[03_i7-9750H_Webb_Full_Res.csv](uploads/98e789808cd74c8586b6e270a4f0b7bb/03_i7-9750H_Webb_Full_Res.csv)
