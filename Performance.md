@@ -138,11 +138,18 @@ NVIDIA Texture Tools (GPU): 28.3701667 seconds
 
 ## Full results
 [00_5950X_crawl_tiles.csv](https://github.com/joseasoler/png2dds/files/9400542/00_5950X_crawl_tiles.csv)
+
 [00_i7-9750H_crawl_tiles.csv](https://github.com/joseasoler/png2dds/files/9400543/00_i7-9750H_crawl_tiles.csv)
+
 [01_5950X_AmbientCG_Bricks075A_4K.csv](https://github.com/joseasoler/png2dds/files/9400544/01_5950X_AmbientCG_Bricks075A_4K.csv)
+
 [01_i7-9750H_AmbientCG_Bricks075A_4K.csv](https://github.com/joseasoler/png2dds/files/9400545/01_i7-9750H_AmbientCG_Bricks075A_4K.csv)
+
 [02_5950X_AmbientCG_MetalPlates014_4K.csv](https://github.com/joseasoler/png2dds/files/9400546/02_5950X_AmbientCG_MetalPlates014_4K.csv)
+
 [02_5950X_i7-9750H_AmbientCG_MetalPlates014_4K.csv](https://github.com/joseasoler/png2dds/files/9400547/02_5950X_i7-9750H_AmbientCG_MetalPlates014_4K.csv)
+
 [03_5950X_Webb_Full_Res.csv](https://github.com/joseasoler/png2dds/files/9400548/03_5950X_Webb_Full_Res.csv)
+
 [03_i7-9750H_Webb_Full_Res.csv](https://github.com/joseasoler/png2dds/files/9400549/03_i7-9750H_Webb_Full_Res.csv)
 
