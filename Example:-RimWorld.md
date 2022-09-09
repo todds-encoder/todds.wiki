@@ -12,4 +12,6 @@ With -o, png2dds will overwrite existing DDS. Remove -o if you prefer png2dds to
 
 -t will show the total time spent encoding textures, and -v will show a progress indicator.
 
+**Important note:** Currently png2dds does not know which mods are currently in your modlist, so it will convert textures for all of them.
+
 You can use `png2dds.exe --help` to check the full list of options that png2dds provides.
