@@ -1,8 +1,10 @@
-png2dds can be used to emulate how RimPy converts textures with this command:
+png2dds can convert RimWorld textures with the following command. It provides better encoding quality than RimPy, at the cost of increased GPU VRAM usage.
+
+`png2dds.exe -f BC7 -o -vf -r Textures -t -v "C:\Program Files (x86)\Steam\steamapps\workshop\content\294100"`
+
+If RimWorld uses too much VRAM, you can switch the encoding format to BC1_ALPHA_BC7. In this mode, png2dds will use the smaller BC1 format for files without transparency, while files with transparency will get encoded with BC7. This is equivalent to RimPy texture encoding.
 
 `png2dds.exe -f BC1_ALPHA_BC7 -o -vf -r Textures -t -v "C:\Program Files (x86)\Steam\steamapps\workshop\content\294100"`
-
-The format BC1_ALPHA_BC7 indicates that files without transparency should be encoded as BC1, while files with transparency should use BC7.
 
 With -o, png2dds will overwrite existing DDS. Remove -o if you prefer png2dds to ignore files which have already been encoded.
 
