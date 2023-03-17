@@ -1,3 +1,5 @@
+**NOTE:** These results are outdated.
+
 This analysis has been created using the [comparedds](https://github.com/joseasoler/todds/blob/main/tools/comparedds/comparedds.py) tool, found in the todds repository.
 
 You can find the full results, including quality metrics and individual file encoding performance for each image set at the end of this page. The comparedds tool linked above and the image sets linked below can be used to replicate these results.
