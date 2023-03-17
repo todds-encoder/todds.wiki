@@ -17,29 +17,15 @@ Install dependencies with vcpkg:
 .\vcpkg.exe install fmt:x64-windows-static
 .\vcpkg.exe install hyperscan:x64-windows-static
 .\vcpkg.exe install hwloc:x64-windows-static
+.\vcpkg.exe install opencv:x64-windows-static
+.\vcpkg.exe install tbb:x64-windows-static
 ```
 
-Unfortunately the version of tbb currently included in vcpkg seems to be lacking some required features so it must be compiled from source.
-
-Launch the x64 Native Tools Command Prompt for VS 2022 and run:
+To compile todds, launch the x64 Native Tools Command Prompt for VS 2022 and run:
 
 ```
-git clone https://github.com/oneapi-src/oneTBB.git
-cd oneTBB
-git checkout v2021.6.0
-mkdir build
-cd build
-cmake -G Ninja -DCMAKE_INSTALL_PREFIX=[path for onetbb] -DCMAKE_BUILD_TYPE=Release -DBUILD_SHARED_LIBS=OFF -DCMAKE_TOOLCHAIN_FILE=[path to vcpkg]/scripts/buildsystems/vcpkg.cmake -DVCPKG_TARGET_TRIPLET=x64-windows-static -DCMAKE_MSVC_RUNTIME_LIBRARY=MultiThreaded -DTBB_TEST=OFF ..
-cmake --build .
-cmake --install .
-```
-
-To compile png2dds, launch the x64 Native Tools Command Prompt for VS 2022 and run:
-
-
-```
-git clone https://github.com/joseasoler/png2dds.git
-cd png2dds
+git clone https://github.com/joseasoler/todds.git
+cd todds
 mkdir build
 cd build
 cmake -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_TOOLCHAIN_FILE=[path to vcpkg]/scripts/buildsystems/vcpkg.cmake -DVCPKG_TARGET_TRIPLET=x64-windows-static -DTBB_DIR=[path for onetbb] -DCMAKE_MSVC_RUNTIME_LIBRARY=MultiThreaded ..
