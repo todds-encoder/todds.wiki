@@ -1,3 +1,9 @@
+## How is texture encoding useful?
+
+Encoding textures will make your game load faster and it will reduce VRAM usage. When fully zoomed in, textures will look exactly the same. When zooming out, they will look more defined and less blurry.
+
+## How to use todds
+
 To use the textures created by todds, you will need to have a mod that enables DDS textures in your modlist, such as [Graphics Settings+](https://steamcommunity.com/sharedfiles/filedetails/?id=1678847247) or [HighQualityTextures](https://steamcommunity.com/sharedfiles/filedetails/?id=1676969930).
 
 todds is a command-line application. It is expected that double clicking on the executable appears to do nothing. You need to launch cmd in the same folder in which you downloaded todds and run it from the command-line.
