@@ -18,7 +18,7 @@ If you are using an older GPU or run into VRAM issues, you should use the follow
 
 If you want to delete the textures created by todds, run:
 
-`todds.exe -cl -r Textures -t -v "C:\Program Files (x86)\Steam\steamapps\workshop\content\294100"`
+`todds.exe -cl -o -r Textures -t -v "C:\Program Files (x86)\Steam\steamapps\workshop\content\294100"`
 
 ### Overwriting textures
 
