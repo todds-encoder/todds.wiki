@@ -1,6 +1,6 @@
-todds is a command-line application. It is expected that double clicking on the executable appears to do nothing. You need to launch cmd in the same folder in which you downloaded todds and run the commands in this page there.
+todds is a command-line application. It is expected that double clicking on the executable appears to do nothing. You need to launch cmd in the same folder in which you downloaded todds and run it from the command-line.
 
-The following are some examples of what can be achieved using todds. Run todds without any parameters to check more of its features.
+The following are some examples of what can be achieved using todds. Run todds without any parameters to learn more about its features.
 
 ### High quality encoding
 
