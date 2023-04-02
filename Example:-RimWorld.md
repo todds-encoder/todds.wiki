@@ -1,3 +1,5 @@
+To use the textures created by todds, you will need to have a mod that enables DDS textures in your modlist, such as [Graphics Settings+](https://steamcommunity.com/sharedfiles/filedetails/?id=1678847247) or [HighQualityTextures](https://steamcommunity.com/sharedfiles/filedetails/?id=1676969930).
+
 todds is a command-line application. It is expected that double clicking on the executable appears to do nothing. You need to launch cmd in the same folder in which you downloaded todds and run it from the command-line.
 
 The following are some examples of what can be achieved using todds. Run todds without any parameters to learn more about its features.
