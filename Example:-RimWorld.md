@@ -1,6 +1,6 @@
 ## How is texture encoding useful?
 
-Encoding textures will make your game load faster and it will reduce VRAM usage. When fully zoomed in, textures will look exactly the same. When zooming out, they will look more defined and less blurry.
+Encoding textures will make your game load faster and reduce VRAM usage. When fully zoomed in, textures will look exactly the same. When zooming out, they will look more defined and less blurry. It also increases performance slightly, especially when zooming out.
 
 ## How to use todds
 
