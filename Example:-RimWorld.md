@@ -22,6 +22,12 @@ If you are using an older GPU or run into VRAM issues, you should use the follow
 
 `todds.exe -f BC1_ALPHA_BC7 -on -vf -fs -r Textures -t -v "C:\Program Files (x86)\Steam\steamapps\workshop\content\294100"`
 
+### Even higher quality encoding
+
+Encoding with this command will take significantly longer but you may get slightly increased texture quality in some cases.
+
+`todds.exe -f BC7 -q 7 -on -vf -fs -r Textures -t -v "C:\Program Files (x86)\Steam\steamapps\workshop\content\294100"`
+
 ### Pausing the encoding process.
 
 You can pause the encoding process at any point by pressing Ctrl+C. To resume the process, just run todds with the same parameters again. Keep in mind that running todds with `-o` (explained below) will always try to encode all textures even if they already exist.
