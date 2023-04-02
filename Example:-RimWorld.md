@@ -1,21 +1,25 @@
-todds can convert RimWorld textures with the following command. It provides better encoding quality than RimPy, at the cost of increased GPU VRAM usage.
+todds is a command-line application. It is expected that double clicking on the executable appears to do nothing. You need to launch cmd in the same folder in which you downloaded todds and run the commands in this page there.
 
-`todds.exe -f BC7 -o -vf -fs -r Textures -t -v "C:\Program Files (x86)\Steam\steamapps\workshop\content\294100"`
+The following are some examples of what can be achieved using todds. Run todds without any parameters to check more of its features.
 
-If RimWorld uses too much VRAM, you can switch the encoding format to BC1_ALPHA_BC7. In this mode, todds will use the smaller BC1 format for files without transparency, while files with transparency will get encoded with BC7. This is equivalent to RimPy texture encoding.
+### High quality encoding
 
-`todds.exe -f BC1_ALPHA_BC7 -o -vf -fs -r Textures -t -v "C:\Program Files (x86)\Steam\steamapps\workshop\content\294100"`
+This is the recommended command to encode RimWorld textures.
 
-With -o, todds will overwrite existing DDS. Remove -o if you prefer todds to ignore files which have already been encoded.
+`todds.exe -f BC7 -on -vf -fs -r Textures -t -v "C:\Program Files (x86)\Steam\steamapps\workshop\content\294100"`
 
--vf Flips the image vertically, which is required for RimWorld textures.
+### Optimize for VRAM
 
--fs forces all encoded images to have width and height divisible by 4. As some mods include textures of sizes that would be invalid after conversion to DDS, this parameter is needed to fix them.
+If you are using an older GPU or run into VRAM issues, you should use the following command instead. The game will also load faster and encoding will take less time.
 
--r is used to filter PNGs. In this case it will only encode files in a path containing the word “Textures”.
+`todds.exe -f BC1_ALPHA_BC7 -on -vf -fs -r Textures -t -v "C:\Program Files (x86)\Steam\steamapps\workshop\content\294100"`
 
--t will show the total time spent encoding textures, and -v will show a progress indicator.
+### Deleting textures
 
-**Important note:** Currently todds does not know which mods are currently in your modlist. It will convert textures for all of your current subscriptions.
+If you want to delete the textures created by todds, run:
 
-You can use `todds.exe --help` to check the full list of options that todds provides.
+`todds.exe -cl -r Textures -t -v "C:\Program Files (x86)\Steam\steamapps\workshop\content\294100"`
+
+### Overwriting textures
+
+If you want to overwrite existing DDS textures, replace the `-on` in the encoding commands with `-o`.
