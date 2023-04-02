@@ -10,7 +10,7 @@ This is the recommended command to encode RimWorld textures.
 
 ### Optimize for VRAM
 
-If you are using an older GPU or run into VRAM issues, you should use the following command instead. The game will also load faster and encoding will take less time.
+If you are using an older GPU or run into VRAM issues, you should use the following command instead. The game will also load faster and encoding will take less time. This mode is equivalent to the encoding used by RimPy.
 
 `todds.exe -f BC1_ALPHA_BC7 -on -vf -fs -r Textures -t -v "C:\Program Files (x86)\Steam\steamapps\workshop\content\294100"`
 
