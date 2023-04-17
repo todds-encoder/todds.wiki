@@ -13,7 +13,8 @@ Install vcpkg: https://vcpkg.io/en/getting-started.html
 Install dependencies with vcpkg:
 
 ```
-.\vcpkg.exe install boost:x64-windows-static
+.\vcpkg.exe install boost-filesystem:x64-windows-static
+.\vcpkg.exe install boost-nowide:x64-windows-static
 .\vcpkg.exe install fmt:x64-windows-static
 .\vcpkg.exe install hyperscan:x64-windows-static
 .\vcpkg.exe install hwloc:x64-windows-static
