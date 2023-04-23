@@ -14,19 +14,19 @@ The following are some examples of what can be achieved using todds. Run todds w
 
 This is the recommended command to encode RimWorld textures.
 
-`todds.exe -f BC7 -on -vf -fs -r Textures -t -v "C:\Program Files (x86)\Steam\steamapps\workshop\content\294100"`
+`todds.exe -f BC7 -on -vf -fs -r Textures -t -p "C:\Program Files (x86)\Steam\steamapps\workshop\content\294100"`
 
 ### Optimize for VRAM
 
 If you are using an older GPU or run into VRAM issues, you should use the following command instead. The game will also load faster and encoding will take less time. This mode is equivalent to the encoding used by RimPy.
 
-`todds.exe -f BC1_ALPHA_BC7 -on -vf -fs -r Textures -t -v "C:\Program Files (x86)\Steam\steamapps\workshop\content\294100"`
+`todds.exe -f BC1_ALPHA_BC7 -on -vf -fs -r Textures -t -p "C:\Program Files (x86)\Steam\steamapps\workshop\content\294100"`
 
 ### Even higher quality encoding
 
 Encoding with this command will take significantly longer but you may get slightly increased texture quality in some cases.
 
-`todds.exe -f BC7 -q 7 -on -vf -fs -r Textures -t -v "C:\Program Files (x86)\Steam\steamapps\workshop\content\294100"`
+`todds.exe -f BC7 -q 7 -on -vf -fs -r Textures -t -p "C:\Program Files (x86)\Steam\steamapps\workshop\content\294100"`
 
 ### Pausing the encoding process
 
@@ -36,7 +36,7 @@ You can pause the encoding process at any point by pressing Ctrl+C. To resume th
 
 If you want to delete the textures created by todds, run:
 
-`todds.exe -cl -o -r Textures -t -v "C:\Program Files (x86)\Steam\steamapps\workshop\content\294100"`
+`todds.exe -cl -o -r Textures -t -p "C:\Program Files (x86)\Steam\steamapps\workshop\content\294100"`
 
 ### Overwriting textures
 
