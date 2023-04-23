@@ -22,7 +22,7 @@ If you are using an older GPU or run into VRAM issues, you should use the follow
 
 `todds.exe -f BC1_ALPHA_BC7 -on -vf -fs -r Textures -t -p "C:\Program Files (x86)\Steam\steamapps\workshop\content\294100"`
 
-### Even higher quality encoding
+### Very high quality encoding
 
 Encoding with this command will take significantly longer but you may get slightly increased texture quality in some cases.
 
@@ -31,6 +31,10 @@ Encoding with this command will take significantly longer but you may get slight
 ### Pausing the encoding process
 
 You can pause the encoding process at any point by pressing Ctrl+C. To resume the process, just run todds with the same parameters again. Keep in mind that running todds with `-o` (explained below) will always try to encode all textures even if they already exist.
+
+### Mipmaps
+
+By default, todds will include [mipmaps](https://en.wikipedia.org/wiki/Mipmap) in the encoded textures. Mipmaps are smaller versions of the texture, already calculated and optimized. Mipmaps will increase exture quality when the game is zoomed out, at the cost of increased VRAM usage. You can disable mipmap generation by adding the `-nm` option to the commands explained before.
 
 ### Deleting textures
 
