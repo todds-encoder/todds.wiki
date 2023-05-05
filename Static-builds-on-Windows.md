@@ -40,3 +40,8 @@ Ubuntu deps for the wiki (not needed for static): `sudo apt install libboost-all
 Needed for static build: `sudo apt install autoconf bison libtool libdbus-1-dev libxrandr-dev libxtst-dev ninja-build`
 
 `mkdir build && cd build && rm -rf * && cmake -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=./ -DCMAKE_TOOLCHAIN_FILE=../vcpkg/scripts/buildsystems/vcpkg.cmake -DVCPKG_TARGET_TRIPLET=x64-linux .. && cmake --build . --target install`
+
+macos prerequisites: 
+xcode-select --install
+and also get build dependencies:
+brew install cmake ninja autoconf libtool pkg-config
