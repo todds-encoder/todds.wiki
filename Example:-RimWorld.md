@@ -1,6 +1,6 @@
 ## How is texture encoding useful?
 
-Encoding textures will make your game load faster and reduce VRAM usage. When fully zoomed in, textures will look exactly the same. When zooming out, they will look more defined and less blurry.
+Encoding textures will make your game load faster and reduce VRAM usage. When fully zoomed in, textures will look better as DDS compression is better than the algorithm used by RimWorld. When zooming out, they will look more defined and less blurry.
 
 ## How to use todds
 
