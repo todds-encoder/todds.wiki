@@ -2,9 +2,11 @@
 
 Encoding textures will make your game load faster and reduce VRAM usage. When fully zoomed in, textures will look better as DDS compression is better than the algorithm used by RimWorld. When zooming out, they will look more defined and less blurry.
 
+By default Rimworld loads your PNG files, generate mipmaps for them, compress them into Unity's internal texture format and copy them to the VRAM. DDS files are compressed in advance and have mipmaps precalculated. Rimworld does not need to do it by itself and thus loads faster.
+
 ## How to use todds
 
-To use the textures created by todds, you will need to have a mod that enables DDS textures in your modlist, such as [Graphics Settings+](https://steamcommunity.com/sharedfiles/filedetails/?id=1678847247) or [HighQualityTextures](https://steamcommunity.com/sharedfiles/filedetails/?id=1676969930).
+To use the textures created by todds, you will need to have a mod that enables DDS textures in your modlist, such as [Performance Fish](https://github.com/bbradson/Performance-Fish), [Graphics Settings+](https://steamcommunity.com/sharedfiles/filedetails/?id=1678847247) or [HighQualityTextures](https://steamcommunity.com/sharedfiles/filedetails/?id=1676969930).
 
 todds is a command-line application. It is expected that double clicking on the executable appears to do nothing. You need to launch cmd in the same folder in which you downloaded todds and run it from the command-line.
 
