@@ -1,6 +1,6 @@
 ## How is texture encoding useful?
 
-Encoding textures will make your game load faster and reduce VRAM usage. When fully zoomed in, textures will look better as DDS compression is better than the algorithm used by RimWorld. When zooming out, they will look more defined and less blurry.
+Encoding textures will make your game load faster and reduce VRAM usage. When fully zoomed in, textures will look better as DDS compression is better than the algorithm used by RimWorld. When zooming out, they will look more defined and less blurry. These textures are stored as different files so they will require additional hard drive space.
 
 By default Rimworld loads your PNG files, generate mipmaps for them, compress them into Unity's internal texture format and copy them to the VRAM. DDS files are compressed in advance and have mipmaps precalculated. Rimworld does not need to do it by itself and thus loads faster.
 
