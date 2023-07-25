@@ -12,7 +12,7 @@ todds is a command-line application. It is expected that double clicking on the 
 
 The following are some examples of what can be achieved using todds. Run todds without any parameters to learn more about its features.
 
-### High quality encoding
+### Default
 
 This is the recommended command to encode RimWorld textures.
 
