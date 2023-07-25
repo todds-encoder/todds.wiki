@@ -6,7 +6,7 @@ By default Rimworld loads your PNG files, generate mipmaps for them, compress th
 
 ## How to use todds
 
-To use the textures created by todds, you will need to have a mod that enables DDS textures in your modlist, such as [Performance Fish](https://github.com/bbradson/Performance-Fish), [Graphics Settings+](https://steamcommunity.com/sharedfiles/filedetails/?id=1678847247) or [HighQualityTextures](https://steamcommunity.com/sharedfiles/filedetails/?id=1676969930).
+To use the textures created by todds, you will need to have a mod that enables DDS textures in your modlist, such as [Performance Fish](https://github.com/bbradson/Performance-Fish) or [Graphics Settings+](https://steamcommunity.com/sharedfiles/filedetails/?id=1678847247).
 
 todds is a command-line application. It is expected that double clicking on the executable appears to do nothing. You need to launch cmd in the same folder in which you downloaded todds and run it from the command-line.
 
@@ -23,12 +23,6 @@ This is the recommended command to encode RimWorld textures.
 If you are using an older GPU or run into VRAM issues, you should use the following command instead. The game will also load faster and encoding will take less time. This mode is equivalent to the encoding used by RimPy.
 
 `todds.exe -f BC1_ALPHA_BC7 -on -vf -fs -r Textures -t -p "C:\Program Files (x86)\Steam\steamapps\workshop\content\294100"`
-
-### Very high quality encoding
-
-Encoding with this command will take significantly longer but you may get slightly increased texture quality in some cases.
-
-`todds.exe -f BC7 -q 7 -on -vf -fs -r Textures -t -p "C:\Program Files (x86)\Steam\steamapps\workshop\content\294100"`
 
 ### Pausing the encoding process
 
