@@ -8,6 +8,7 @@ cd ..
 git clone https://github.com/joseasoler/todds.git
 cd todds
 python3 ./get_ispc.py
+PATH=$PATH:[PATH TO TODDS]/ispc/bin
 mkdir build
 cd build
 cmake -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=[path in which todds will be placed] -DCMAKE_TOOLCHAIN_FILE=[path to vcpkg]/scripts/buildsystems/vcpkg.cmake -DVCPKG_TARGET_TRIPLET=x64-linux
