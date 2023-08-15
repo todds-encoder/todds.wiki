@@ -4,7 +4,6 @@ sudo snap install cmake --classic
 git clone https://github.com/microsoft/vcpkg.git
 cd vcpkg
 ./bootstrap-vcpkg.sh
-./vcpkg install boost catch2 hyperscan tbb fmt opencv
 cd ..
 git clone https://github.com/joseasoler/todds.git
 cd todds
