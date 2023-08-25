@@ -28,6 +28,9 @@ To compile todds, launch the x64 Native Tools Command Prompt for VS 2022 and run
 git clone https://github.com/joseasoler/todds.git
 cd todds
 git submodule update --init --recursive
+cd vcpkg
+.\bootstrap-vcpkg.bat
+cd ..
 mkdir build
 cd build
 cmake -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=[path in which todds will be placed] -DCMAKE_TOOLCHAIN_FILE=./vcpkg/scripts/buildsystems/vcpkg.cmake -DVCPKG_TARGET_TRIPLET=x64-windows-static -DCMAKE_MSVC_RUNTIME_LIBRARY=MultiThreaded ..
