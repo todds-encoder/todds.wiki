@@ -8,21 +8,7 @@ Install ninja and ensure that it is in your PATH: https://github.com/ninja-build
 
 Install git: https://git-scm.com/
 
-Install vcpkg: https://vcpkg.io/en/getting-started.html
-
-Install dependencies with vcpkg:
-
-```
-.\vcpkg.exe install boost-filesystem:x64-windows-static
-.\vcpkg.exe install boost-nowide:x64-windows-static
-.\vcpkg.exe install fmt:x64-windows-static
-.\vcpkg.exe install hyperscan:x64-windows-static
-.\vcpkg.exe install hwloc:x64-windows-static
-.\vcpkg.exe install opencv:x64-windows-static
-.\vcpkg.exe install tbb:x64-windows-static
-```
-
-To compile todds, launch the x64 Native Tools Command Prompt for VS 2022 and run:
+To setup the todds repository, launch the x64 Native Tools Command Prompt for VS 2022 and run:
 
 ```
 git clone https://github.com/joseasoler/todds.git
@@ -30,9 +16,12 @@ cd todds
 git submodule update --init --recursive
 cd vcpkg
 .\bootstrap-vcpkg.bat
-cd ..
-mkdir build
-cd build
+
+```
+
+To compile, just run:
+
+```
 cmake --preset config-windows-release
 cmake --build . --target install
 ```
