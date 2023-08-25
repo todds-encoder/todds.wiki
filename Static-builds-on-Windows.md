@@ -16,7 +16,6 @@ cd todds
 git submodule update --init --recursive
 cd vcpkg
 .\bootstrap-vcpkg.bat
-
 ```
 
 To compile, just run:
