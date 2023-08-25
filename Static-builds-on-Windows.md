@@ -23,5 +23,5 @@ To compile, just run:
 
 ```
 cmake --preset config-windows-release
-cmake --build . --target install
+cmake --build --target install --preset build-windows-release
 ```
