@@ -14,8 +14,6 @@ To setup the todds repository, launch the x64 Native Tools Command Prompt for VS
 git clone https://github.com/joseasoler/todds.git
 cd todds
 git submodule update --init --recursive
-cd vcpkg
-.\bootstrap-vcpkg.bat
 ```
 
 To compile, just run:
