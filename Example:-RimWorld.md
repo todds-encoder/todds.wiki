@@ -8,19 +8,17 @@ By default Rimworld loads your PNG files, generate mipmaps for them, compress th
 
 To use the textures created by todds, you will need to have a mod that enables DDS textures in your modlist, such as [Performance Fish](https://github.com/bbradson/Performance-Fish) or [Graphics Settings+](https://steamcommunity.com/sharedfiles/filedetails/?id=1678847247).
 
-todds is a command-line application. It is expected that double clicking on the executable appears to do nothing. You need to launch cmd in the same folder in which you downloaded todds and run it from the command-line.
-
-The following are some examples of what can be achieved using todds. Run todds without any parameters to learn more about its features.
-
-### Default
-
-This is the recommended command to encode RimWorld textures.
+todds is a command-line application. It is expected that double clicking on the executable appears to do nothing. You need to launch cmd in the same folder in which you downloaded todds and run it from the command-line. This is the recommended command to encode RimWorld textures.
 
 `todds.exe -f BC1_ALPHA_BC7 -on -vf -fs -r Textures -t -p "C:\Program Files (x86)\Steam\steamapps\workshop\content\294100"`
 
+## Advanced options
+
+The following are some examples of what can be achieved using todds. Run todds without any parameters to learn more about its features.
+
 ### Remove mipmaps
 
-By default, todds will include [mipmaps](https://en.wikipedia.org/wiki/Mipmap) in the encoded textures. Mipmaps are smaller versions of the texture, already calculated and optimized. Mipmaps will increase texture quality when the game is zoomed out, at the cost of increased VRAM usage. You can disable mipmap generation by adding the `-nm` option to the command described above:
+By default, todds will include [mipmaps](https://en.wikipedia.org/wiki/Mipmap) in the encoded textures. Mipmaps are smaller versions of the texture, already calculated and optimized. Mipmaps will increase texture quality when the game is zoomed out, at the cost of increased VRAM usage. You can disable mipmap generation by adding the `-nm` option.
 
 `todds.exe -f BC1_ALPHA_BC7 -on -nm -vf -fs -r Textures -t -p "C:\Program Files (x86)\Steam\steamapps\workshop\content\294100"`
 
