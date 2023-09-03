@@ -10,7 +10,7 @@ To use the textures created by todds, you will need to have a mod that enables D
 
 todds is a command-line application. It is expected that double clicking on the executable appears to do nothing. You need to launch cmd in the same folder in which you downloaded todds and run it from the command-line. This is the recommended command to encode RimWorld textures.
 
-`todds.exe -f BC1_ALPHA_BC7 -on -vf -fs -r Textures -t -p "C:\Program Files (x86)\Steam\steamapps\workshop\content\294100"`
+`todds.exe -f BC1 -af BC7 -on -vf -fs -r Textures -t -p "C:\Program Files (x86)\Steam\steamapps\workshop\content\294100"`
 
 ## Advanced options
 
@@ -20,7 +20,7 @@ The following are some examples of what can be achieved using todds. Run todds w
 
 By default, todds will include [mipmaps](https://en.wikipedia.org/wiki/Mipmap) in the encoded textures. Mipmaps are smaller versions of the texture, already calculated and optimized. Mipmaps will increase texture quality when the game is zoomed out, at the cost of increased VRAM usage. You can disable mipmap generation by adding the `-nm` option.
 
-`todds.exe -f BC1_ALPHA_BC7 -on -nm -vf -fs -r Textures -t -p "C:\Program Files (x86)\Steam\steamapps\workshop\content\294100"`
+`todds.exe -f BC1 -af BC7 -on -nm -vf -fs -r Textures -t -p "C:\Program Files (x86)\Steam\steamapps\workshop\content\294100"`
 
 ### Pausing the encoding process
 
