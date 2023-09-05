@@ -20,5 +20,5 @@ To compile, just run:
 
 ```
 cmake --preset config-windows-release
-cmake --build --target install --preset build-windows-release
+cmake --build --target install --preset win-rel-msvc
 ```
