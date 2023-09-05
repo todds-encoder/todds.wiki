@@ -19,6 +19,6 @@ git submodule update --init --recursive
 To compile, just run:
 
 ```
-cmake --preset config-windows-release
+cmake --preset cfg-win-rel-msvc
 cmake --build --target install --preset win-rel-msvc
 ```
