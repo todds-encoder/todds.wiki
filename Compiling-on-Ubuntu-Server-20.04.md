@@ -9,7 +9,7 @@ cd vcpkg
 cd ..
 git clone https://github.com/joseasoler/todds.git
 cd todds
-python3 ./get_ispc.py
+python3 ./tools/get_ispc.py
 PATH=$PATH:[PATH TO TODDS]/ispc/bin
 mkdir build
 cd build
