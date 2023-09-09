@@ -18,7 +18,7 @@ The following are some examples of what can be achieved using todds. Run todds w
 
 ### Remove mipmaps
 
-By default, todds will include [mipmaps](https://en.wikipedia.org/wiki/Mipmap) in the encoded textures. Mipmaps are smaller versions of the texture, already calculated and optimized. Mipmaps will increase texture quality when the game is zoomed out, at the cost of increased VRAM usage. You can disable mipmap generation by adding the `-nm` option.
+By default, todds will include [mipmaps](https://en.wikipedia.org/wiki/Mipmap) in the encoded textures. Mipmaps are smaller versions of the texture, already calculated and optimized. Mipmaps will increase texture quality when the game is zoomed out, at the cost of increased hard drive and VRAM usage. You can disable mipmap generation by adding the `-nm` option.
 
 `todds.exe -f BC1 -af BC7 -on -nm -vf -fs -r Textures -t -p "C:\Program Files (x86)\Steam\steamapps\workshop\content\294100"`
 
