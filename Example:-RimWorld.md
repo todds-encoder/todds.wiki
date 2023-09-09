@@ -12,11 +12,11 @@ todds is a command-line application. It is expected that double clicking on the 
 
 ## In-depth explanation
 
-If the textures of your modlist are not encoded, RimWorld will need to encode each texture while the game is launching. This encoding is done at a low quality level to speed up the process, but it will impact loading times.
+If the textures of your modlist are not encoded, RimWorld will need to encode each texture while the game is launching. This encoding is done at a low quality level to speed up the process, but it will still take some time.
 
-RimWorld will also need to generate [mipmaps](https://en.wikipedia.org/wiki/Mipmap) for these textures. Mipmaps are smaller versions of the texture, which are used when zooming out. Downscaling the images to generate mipmaps also takes time during every game load, and it is also done with a fast algorithm which makes textures look blurry when zooming out.
+RimWorld will also need to generate [mipmaps](https://en.wikipedia.org/wiki/Mipmap) for these textures. Mipmaps are smaller versions of the texture, which are used when zooming out. Downscaling the images to generate mipmaps also takes time during every game load, and it uses a fast algorithm which makes textures look blurry when zooming out.
 
-todds generates DDS files using a high quality level. These DDS files also include precalculated mipmaps at a high quality level. When RimWorld loads these files, it does not need to encode textures or calculate mipmaps, resulting in improved loading times. Textures will look better in-game, thanks to the increased encoding and mipmap quality. Finally, DDS Files take less VRAM.
+todds generates DDS files at a high quality level. These DDS files also include pre-calculated mipmaps at a high quality level. When RimWorld loads these files, it does not need to encode textures or calculate mipmaps, resulting in improved loading times. Textures will look better in-game, thanks to the increased encoding and mipmap quality. Finally, DDS files are designed to take less VRAM when loaded.
 
 ## Advanced options
 
