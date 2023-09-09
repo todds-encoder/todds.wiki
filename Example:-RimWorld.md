@@ -1,26 +1,26 @@
 ## How is texture encoding useful?
 
-Encoding textures will make your game load faster and reduce VRAM usage. When fully zoomed in, textures will look better as DDS compression is better than the algorithm used by RimWorld. When zooming out, they will look more defined and less blurry. These textures are stored as different files so they will require additional hard drive space.
-
-By default Rimworld loads your PNG files, generate mipmaps for them, compress them into Unity's internal texture format and copy them to the VRAM. DDS files are compressed in advance and have mipmaps precalculated. Rimworld does not need to do it by itself and thus loads faster.
+Encoding textures using todds will make your game load faster and reduce VRAM usage. It will also make textures look better in-game at default zoom levels, and make them less blurry when zooming out.
 
 ## How to use todds
 
-To use the textures created by todds, you will need to have a mod that enables DDS textures in your modlist, such as [Performance Fish](https://github.com/bbradson/Performance-Fish) or [Graphics Settings+](https://steamcommunity.com/sharedfiles/filedetails/?id=1678847247).
+RimWorld can't load encoded textures by default. You will need to have a mod that enables DDS textures in your modlist, such as [Performance Fish](https://github.com/bbradson/Performance-Fish) or [Graphics Settings+](https://steamcommunity.com/sharedfiles/filedetails/?id=1678847247).
 
-todds is a command-line application. It is expected that double clicking on the executable appears to do nothing. You need to launch cmd in the same folder in which you downloaded todds and run it from the command-line. This is the recommended command to encode RimWorld textures.
+todds is a command-line application. It is expected that double clicking on the executable appears to do nothing. You need to launch the cmd application in the same folder in which you downloaded todds and run the tool from the command-line. This is the recommended command to encode RimWorld textures.
 
 `todds.exe -f BC1 -af BC7 -on -vf -fs -r Textures -t -p "C:\Program Files (x86)\Steam\steamapps\workshop\content\294100"`
+
+## In-depth explanation
+
+If the textures of your modlist are not encoded, RimWorld will need to encode each texture while the game is launching. This encoding is done at a low quality level to speed up the process, but it will impact loading times.
+
+RimWorld will also need to generate [mipmaps](https://en.wikipedia.org/wiki/Mipmap) for these textures. Mipmaps are smaller versions of the texture, which are used when zooming out. Downscaling the images to generate mipmaps also takes time during every game load, and it is also done with a fast algorithm which makes textures look blurry when zooming out.
+
+todds generates DDS files using a high quality level. These DDS files also include precalculated mipmaps at a high quality level. When RimWorld loads these files, it does not need to encode textures or calculate mipmaps, resulting in improved loading times. Textures will look better in-game, thanks to the increased encoding and mipmap quality. Finally, DDS Files take less VRAM.
 
 ## Advanced options
 
 The following are some examples of what can be achieved using todds. Run todds without any parameters to learn more about its features.
-
-### Remove mipmaps
-
-By default, todds will include [mipmaps](https://en.wikipedia.org/wiki/Mipmap) in the encoded textures. Mipmaps are smaller versions of the texture, already calculated and optimized. Mipmaps will increase texture quality when the game is zoomed out, at the cost of increased hard drive and VRAM usage. You can disable mipmap generation by adding the `-nm` option.
-
-`todds.exe -f BC1 -af BC7 -on -nm -vf -fs -r Textures -t -p "C:\Program Files (x86)\Steam\steamapps\workshop\content\294100"`
 
 ### Pausing the encoding process
 
@@ -35,3 +35,12 @@ If you want to overwrite existing DDS textures, replace the `-on` in the encodin
 If you want to delete the textures created by todds, run:
 
 `todds.exe -cl -o -r Textures -t -p "C:\Program Files (x86)\Steam\steamapps\workshop\content\294100"`
+
+### Remove mipmaps
+
+It is possible to encode textures without mipmaps. This will result in a reduction of the file size of DDS textures. But as mentioned above in the in-depth explanation, RimWorld will need to calculate mipmaps if they are missing, resulting in increased loading times and blurrier textures when zooming out.
+
+If you want to encode textures without mipmaps, you can add the `-nm` option:
+
+`todds.exe -f BC1 -af BC7 -on -nm -vf -fs -r Textures -t -p "C:\Program Files (x86)\Steam\steamapps\workshop\content\294100"`
+
