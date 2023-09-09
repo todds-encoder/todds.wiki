@@ -10,6 +10,8 @@ todds is a command-line application. It is expected that double clicking on the 
 
 `todds.exe -f BC1 -af BC7 -on -vf -fs -r Textures -t -p "C:\Program Files (x86)\Steam\steamapps\workshop\content\294100"`
 
+You can pause the encoding process at any point by pressing Ctrl+C. To resume the process, just run todds with the same parameters again.
+
 ## In-depth explanation
 
 If the textures of your modlist are not encoded, RimWorld will need to encode each texture while the game is launching. This encoding is done at a low quality level to speed up the process, but it will still take some time.
@@ -22,13 +24,9 @@ todds generates DDS files at a high quality level. These DDS files also include 
 
 The following are some examples of what can be achieved using todds. Run todds without any parameters to learn more about its features.
 
-### Pausing the encoding process
-
-You can pause the encoding process at any point by pressing Ctrl+C. To resume the process, just run todds with the same parameters again. Keep in mind that running todds with `-o` (explained below) will always try to encode all textures even if they already exist.
-
 ### Overwriting textures
 
-If you want to overwrite existing DDS textures, replace the `-on` in the encoding commands with `-o`. Keep in mind that todds will always try to encode every texture again every time you run it.
+If you want to overwrite existing DDS textures, replace the `-on` in the encoding commands with `-o`. Keep in mind that using Ctrl+C to pause encoding when `-o` is enabled is not useful as todds will still need to encode every texture again every time you run it with this parameter.
 
 ### Deleting textures
 
