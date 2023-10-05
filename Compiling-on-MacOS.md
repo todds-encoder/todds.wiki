@@ -23,6 +23,7 @@ rm -rf build && mkdir build && cd build && cmake -G Ninja -DCMAKE_BUILD_TYPE=Rel
 Apple Silicon:
 
 ```bash
+brew install cmake ninja autoconf automake libtool pkg-config
 cd [Git root]
 mkdir build
 cd build
