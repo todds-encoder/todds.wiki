@@ -8,8 +8,10 @@ git clone https://github.com/joseasoler/todds.git
 cd todds
 python3 ./tools/get_ispc.py
 PATH=$PATH:[PATH TO TODDS]/ispc/bin
-
 git submodule update --init --recursive
-cmake --preset cfg-linux-rel-gcc
-cmake --build --target install --preset linux-rel-gcc
+
+mkdir build
+cd build
+cmake -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=[path in which todds will be placed] -DCMAKE_TOOLCHAIN_FILE=../submodules/scripts/buildsystems/vcpkg.cmake -DVCPKG_TARGET_TRIPLET=x64-linux -DCMAKE_C_COMPILER=gcc-13 -DCMAKE_CXX_COMPILER=g++-13 ..
+cmake --build . --target install
 ```
